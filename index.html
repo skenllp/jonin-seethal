@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF9EF">
+
+  <title>Tonin &amp; Seethal | Wedding Invitation</title>
+  <meta name="description" content="Together with their families, Tonin and Seethal invite you to celebrate their wedding on 4 January 2027.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tonin &amp; Seethal | Wedding Invitation">
+  <meta property="og:description" content="Together with their families, Tonin and Seethal invite you to celebrate their wedding on 4 January 2027.">
+  <meta property="og:url" content="https://tonin-seethal.vercel.app/">
+  <meta property="og:image" content="https://tonin-seethal.vercel.app/assets/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://tonin-seethal.vercel.app/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="The wedding of Tonin and Seethal, Monday, 4 January 2027 at 4:00 PM">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tonin-seethal.vercel.app/assets/og-image.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Images -->
+  <link rel="preload" as="image" href="assets/envelope/envelope-base.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/wax-stamp.webp">
+  <link rel="preload" as="image" href="assets/hero-chandelier.webp">
+  <link rel="preload" as="image" href="assets/hero-curtain.webp">
+
+  <link rel="stylesheet" href="style.css">
+
+  <noscript>
+    <style>
+      html.is-locked, html.is-locked body { overflow: auto; }
+      .opening { display: none; }
+      .hero-chandelier, .hero-aisle, .hero-glow, .hero-curtain { opacity: 1 !important; animation: none !important; transform: none !important; }
+      .invitation { opacity: 1 !important; transform: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- ============ SCREEN 1 — STATIC OPENING (tap the wax stamp) ============ -->
+  <section class="opening" id="opening" aria-label="Wedding invitation opening">
+    <div class="opening-stage" id="opening-stage">
+      <div class="envelope-scene" aria-hidden="true">
+        <img class="envelope-base" src="assets/envelope/envelope-base.jpg" alt="" fetchpriority="high">
+        <img class="envelope-flap flap-top" src="assets/envelope/flap-top.png" alt="">
+        <img class="envelope-flap flap-left" src="assets/envelope/flap-left.png" alt="">
+        <img class="envelope-flap flap-right" src="assets/envelope/flap-right.png" alt="">
+        <img class="envelope-flap flap-bottom" src="assets/envelope/flap-bottom.png" alt="">
+        <div class="envelope-light"></div>
+      </div>
+      <button type="button" class="open-seal" id="open-btn" aria-label="Open Wedding Invitation">
+        <span class="seal" aria-hidden="true"><img src="assets/envelope/wax-seal.png" alt="" width="220" height="220"></span>
+        <span class="seal-label" aria-hidden="true">OPEN INVITATION</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2 — MAIN INVITATION ============ -->
+  <main class="invitation" id="invitation" tabindex="-1" aria-label="Wedding invitation details">
+
+    <!-- Hosts + couple (chandelier / wedding aisle) -->
+    <section class="hero" aria-labelledby="couple-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-glow"></span>
+        <!-- aisle image removed: assets/hero-aisle.webp is not in the project (it rendered as a broken-image outline) -->
+        <span class="hero-chandelier"><img src="assets/hero-chandelier.webp" alt="" width="680" height="1020" decoding="async"></span>
+      </div>
+      <picture class="hero-curtain" aria-hidden="true">
+        <source srcset="assets/hero-curtain.webp" type="image/webp">
+        <img src="assets/hero-curtain.png" alt="" width="941" height="1672" decoding="async">
+      </picture>
+      <div class="hero-content">
+        <blockquote class="verse reveal" style="--d:.05s">
+          <p class="verse-text">"So they are no longer two, but one flesh. Therefore what God has joined together, let no one separate."</p>
+          <cite class="verse-cite">Matthew 19:6</cite>
+        </blockquote>
+
+        <p class="parents reveal">Mr. M. V. George &amp; Mrs. Lissa George</p>
+        <p class="address reveal" style="--d:.12s">Mulacambilly House, East Cheranalloor</p>
+
+        <p class="text reveal" style="--d:.24s">Request the honour of your gracious presence and blessings on the auspicious occasion of the wedding of their beloved son</p>
+
+        <h2 class="names" id="couple-heading">
+          <span class="gold-text reveal reveal--name" style="--d:.4s">Tonin</span>
+          <span class="amp reveal" style="--d:.55s" aria-hidden="true">&amp;</span>
+          <span class="gold-text reveal reveal--name" style="--d:.7s">Seethal</span>
+        </h2>
+
+        <p class="parents parents--bride reveal" style="--d:.9s">Daughter of Mr. Shaji Thomas &amp; Mrs. Princy Shaji</p>
+        <p class="address reveal" style="--d:1s">Adiyattiparambil House, Moorkanad</p>
+
+        <div class="hero-quote reveal" style="--d:1.1s" aria-label="Closing sentiment">
+          <div class="hero-quote-divider" aria-hidden="true"></div>
+          <p class="hero-quote-text">Two hearts, one promise,<br>a lifetime of love.</p>
+          <p class="hero-quote-sub">With Love &amp; Blessings of Our Families</p>
+        </div>
+      </div>
+
+      <button class="hero-scroll-btn" id="hero-scroll" aria-label="Scroll down">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- Date + countdown -->
+    <section class="date-section" aria-labelledby="date-heading">
+      <h2 class="sr-only" id="date-heading">Wedding date and countdown</h2>
+
+      <p class="label label--lg reveal">Monday</p>
+      <p class="date reveal" style="--d:.1s"><time datetime="2027-01-04">4 January 2027</time></p>
+      <p class="time reveal" style="--d:.2s">At <time datetime="16:00">4:00 PM</time></p>
+
+            <div class="countdown reveal" id="countdown" role="timer" aria-live="off" aria-label="Time remaining until the wedding" style="--d:.4s">
+        <div class="cd-unit"><span class="cd-num" data-unit="days">00</span><span class="cd-label">Days</span></div>
+        <div class="cd-unit"><span class="cd-num" data-unit="hours">00</span><span class="cd-label">Hours</span></div>
+        <div class="cd-unit"><span class="cd-num" data-unit="minutes">00</span><span class="cd-label">Minutes</span></div>
+        <div class="cd-unit"><span class="cd-num" data-unit="seconds">00</span><span class="cd-label">Seconds</span></div>
+      </div>
+      <p class="countdown-done" id="countdown-done" hidden>With hearts full of gratitude, thank you for celebrating with us.</p>
+
+      <div class="divider reveal" style="--d:.5s" aria-hidden="true"><i></i></div>
+      <div class="venues-compliments reveal" style="--d:.6s">
+        <p class="closing-lead">Request your prayers</p>
+        <p class="closing-names">&amp; blessings for the Marriage</p>
+      </div>
+    </section>
+
+
+    <!-- Ceremony + reception (watercolour venues) -->
+    <section class="scene scene--venues" aria-labelledby="venues-heading">
+      <div class="scene-bg" aria-hidden="true"><i class="slice slice--top"></i><i class="slice slice--mid"></i><i class="slice slice--bot"></i></div>
+
+      <div class="scene-content">
+        <h2 class="sr-only" id="venues-heading">Wedding venues</h2>
+
+        <article class="venue reveal">
+          <h3 class="label label--lg">Wedding Ceremony</h3>
+          <p class="venue-name">St. Francis Xavier's Church</p>
+          <p class="address">East Cheranalloor</p>
+          <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=St+Francis+Xavier%27s+Church+East+Cheranalloor" target="_blank" rel="noopener noreferrer">View Location<span class="sr-only"> of the wedding ceremony (opens in a new tab)</span></a>
+        </article>
+
+        <div class="divider reveal" aria-hidden="true"><i></i></div>
+
+        <article class="venue reveal" style="--d:.15s">
+          <h3 class="label label--lg">Wedding Reception</h3>
+          <p class="venue-name">St. Francis Xavier's Church Main Auditorium</p>
+          <p class="address">East Cheranalloor</p>
+          <p class="time">From <time datetime="18:00">6:00 PM</time> to <time datetime="22:00">10:00 PM</time></p>
+          <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=St+Francis+Xavier%27s+Church+Main+Auditorium+East+Cheranalloor" target="_blank" rel="noopener noreferrer">View Location<span class="sr-only"> of the wedding reception (opens in a new tab)</span></a>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- RSVP (ivory paper, champagne-gold arch) -->
+    <!--
+    <section class="scene scene--rsvp" aria-labelledby="rsvp-heading">
+      <div class="scene-bg" aria-hidden="true"><i class="slice slice--top"></i><i class="slice slice--mid"></i><i class="slice slice--bot"></i></div>
+      <div class="scene-content">
+        <div class="rsvp reveal">
+          <h2 class="rsvp-title" id="rsvp-heading">RSVP</h2>
+          <p class="rsvp-sub">Kindly confirm your presence.</p>
+
+          <form id="rsvp-form" novalidate>
+            <div class="hp" aria-hidden="true">
+              <label for="rsvp-website">Website</label>
+              <input type="text" id="rsvp-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="rsvp-name">Your Name</label>
+              <input class="input" type="text" id="rsvp-name" name="name" placeholder="Full name" autocomplete="name" maxlength="80" required aria-describedby="rsvp-name-error">
+              <p class="field-error" id="rsvp-name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <p class="field-label" id="rsvp-attend-label">Will you celebrate with us?</p>
+              <div class="choices" role="group" aria-labelledby="rsvp-attend-label" aria-describedby="rsvp-attend-error">
+                <button type="button" class="choice" data-value="accept" aria-pressed="false">Joyfully Accept</button>
+                <button type="button" class="choice" data-value="decline" aria-pressed="false">Regretfully Decline</button>
+              </div>
+              <p class="field-error" id="rsvp-attend-error" hidden></p>
+            </div>
+
+            <div class="field" id="rsvp-guests-field">
+              <label class="field-label" for="rsvp-guests">Number of Guests</label>
+              <select class="input input--select" id="rsvp-guests" name="guests" aria-describedby="rsvp-guests-error">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+              <p class="field-error" id="rsvp-guests-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="rsvp-note">A note for the couple <span class="field-optional">(optional)</span></label>
+              <textarea class="input input--textarea" id="rsvp-note" name="note" rows="2" maxlength="500" placeholder="Your blessings &amp; wishes..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--solid" id="rsvp-submit">Send RSVP</button>
+            <p class="form-status" id="rsvp-status" role="status" aria-live="polite" hidden></p>
+          </form>
+
+          <div class="rsvp-thanks" id="rsvp-thanks" tabindex="-1" hidden>
+            <div class="divider" aria-hidden="true"><i></i></div>
+            <p class="rsvp-thanks-title">Thank you for your response!</p>
+            <p class="rsvp-thanks-sub" id="rsvp-thanks-sub"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    -->
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" aria-label="Closing blessing">
+    <div class="divider reveal" aria-hidden="true"><i></i></div>
+
+    <p class="footer-blessing reveal" style="--d:.1s">Request your prayers &amp; blessings for the Marriage</p>
+
+    <h2 class="footer-names reveal" style="--d:.2s">
+      <span class="gold-text">Tonin</span>
+      <span class="footer-amp" aria-hidden="true">&amp;</span>
+      <span class="gold-text">Seethal</span>
+    </h2>
+
+    <p class="footer-date reveal" style="--d:.3s">
+      <time datetime="2027-01-04">Monday, 4 January 2027</time> &middot; East Cheranalloor
+    </p>
+
+    <p class="footer-verse reveal" style="--d:.4s">"What God has joined together, let no one separate."</p>
+  </footer>
+
+  <!-- Background music: starts when the visitor taps the wax stamp (browsers require a tap), loops, can be muted -->
+  <audio id="bgm" src="assets/music.mp3" loop preload="none"></audio>
+  <button type="button" class="music-toggle" id="music-toggle" aria-label="Play music" aria-pressed="false">
+    <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>
+      <path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11"/>
+    </svg>
+    <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>
+      <path d="M16 9.5l5 5M21 9.5l-5 5"/>
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
